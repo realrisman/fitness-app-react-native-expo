@@ -1,17 +1,25 @@
 import { useSignUp } from "@clerk/clerk-expo";
 import { Link, useRouter } from "expo-router";
-import * as React from "react";
-import { Text, TextInput, TouchableOpacity, View } from "react-native";
+import { useState } from "react";
+import {
+  KeyboardAvoidingView,
+  Platform,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
+} from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import LogoBranding from "../components/LogoBranding";
 
 export default function SignUp() {
   const { isLoaded, signUp, setActive } = useSignUp();
   const router = useRouter();
 
-  const [emailAddress, setEmailAddress] = React.useState("");
-  const [password, setPassword] = React.useState("");
-  const [pendingVerification, setPendingVerification] = React.useState(false);
-  const [code, setCode] = React.useState("");
+  const [emailAddress, setEmailAddress] = useState("");
+  const [password, setPassword] = useState("");
+  const [pendingVerification, setPendingVerification] = useState(false);
+  const [code, setCode] = useState("");
 
   // Handle submission of sign-up form
   const onSignUpPress = async () => {
@@ -81,8 +89,21 @@ export default function SignUp() {
   }
 
   return (
-    <SafeAreaView>
-      <>
+    <SafeAreaView className="flex-1 bg-gray-50">
+      <KeyboardAvoidingView
+        behavior={Platform.OS === "ios" ? "padding" : "height"}
+        className="flex-1"
+      >
+        <View className="flex-1 px-6">
+          {/* Main */}
+          <View className="flex-1 justify-center">
+            {/* Logo/Branding */}
+            <LogoBranding isJoin />
+          </View>
+
+          {/* Footer */}
+        </View>
+
         <Text>Sign up</Text>
         <TextInput
           autoCapitalize="none"
@@ -105,7 +126,7 @@ export default function SignUp() {
             <Text>Sign in</Text>
           </Link>
         </View>
-      </>
+      </KeyboardAvoidingView>
     </SafeAreaView>
   );
 }
