@@ -7,7 +7,7 @@ export default function RootLayout() {
   return (
     <Tabs>
       <Tabs.Screen
-        name="index"
+        name="(app)/index"
         options={{
           title: "Home",
           headerShown: false,
@@ -17,7 +17,7 @@ export default function RootLayout() {
         }}
       />
       <Tabs.Screen
-        name="profile"
+        name="(app)/profile"
         options={{
           title: "Profile",
           headerShown: false,
@@ -27,7 +27,7 @@ export default function RootLayout() {
         }}
       />
       <Tabs.Screen
-        name="history"
+        name="(app)/history"
         options={{
           title: "History",
           headerShown: false,
