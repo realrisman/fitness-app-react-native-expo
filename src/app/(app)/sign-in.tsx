@@ -1,6 +1,6 @@
 import { useSignIn } from "@clerk/clerk-expo";
 import { Ionicons } from "@expo/vector-icons";
-import { useRouter } from "expo-router";
+import { Link, useRouter } from "expo-router";
 import { useState } from "react";
 import {
   KeyboardAvoidingView,
@@ -148,6 +148,18 @@ export default function SignIn() {
 
             {/* Google Sign In Button */}
             <GoogleSignIn />
+
+            {/* Sign Up Link */}
+            <View className="flex-row justify-center items-center mt-4">
+              <Text className="text-gray-600 ">
+                Don&apos;t have an account?{" "}
+              </Text>
+              <Link href="/sign-up" asChild>
+                <TouchableOpacity>
+                  <Text className="text-blue-600 font-semibold">Sign up</Text>
+                </TouchableOpacity>
+              </Link>
+            </View>
           </View>
 
           {/* Footer section */}
