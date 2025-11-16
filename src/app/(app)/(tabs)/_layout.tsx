@@ -57,20 +57,20 @@ export default function Layout() {
         }}
       />
 
-      {/* <Tabs.Screen
+      <Tabs.Screen
         name="profile"
         options={{
           title: "Profile",
           headerShown: false,
-          tabBarIcon: ({ ...props }) => (
-            <Image
-              source={user?.imageUrl ?? user?.externalAccounts[0]?.imageUrl}
-              className="rounded-full"
-              style={{ width: 28, height: 28, borderRadius: 100 }}
-            />
-          ),
+          //   tabBarIcon: ({ ...props }) => (
+          //     <Image
+          //       source={user?.imageUrl ?? user?.externalAccounts[0]?.imageUrl}
+          //       className="rounded-full"
+          //       style={{ width: 28, height: 28, borderRadius: 100 }}
+          //     />
+          //   ),
         }}
-      /> */}
+      />
     </Tabs>
   );
 }
