@@ -87,7 +87,7 @@ export default function SignIn() {
                 </View>
               </View>
 
-              {/* Passowrd Input */}
+              {/* Password Input */}
               <View className="mb-6">
                 <Text className="text-sm font-medium text-gray-700 mb-2">
                   Password
@@ -147,7 +147,7 @@ export default function SignIn() {
               </Text>
               <Link href="/sign-up" asChild>
                 <TouchableOpacity>
-                  <Text className="text-blue-600 font-semibold">Sign up</Text>
+                  <Text className="text-blue-600 font-semibold">Sign Up</Text>
                 </TouchableOpacity>
               </Link>
             </View>
