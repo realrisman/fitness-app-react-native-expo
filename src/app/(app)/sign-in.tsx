@@ -4,7 +4,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 const SignIn = () => {
   return (
-    <SafeAreaView>
+    <SafeAreaView className="flex-1">
       <Text>SignIn</Text>
     </SafeAreaView>
   );
