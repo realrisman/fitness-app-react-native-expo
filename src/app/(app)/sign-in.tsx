@@ -11,6 +11,7 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import GoogleSignIn from "../components/GoogleSignIn";
 
 export default function SignIn() {
   const { signIn, setActive, isLoaded } = useSignIn();
@@ -146,7 +147,7 @@ export default function SignIn() {
             </View>
 
             {/* Google Sign In Button */}
-            {/* To be implemented */}
+            <GoogleSignIn />
           </View>
 
           {/* Footer section */}
