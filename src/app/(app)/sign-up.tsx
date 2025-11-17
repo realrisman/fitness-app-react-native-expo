@@ -154,6 +154,13 @@ export default function SignUp() {
                 </TouchableOpacity>
               </View>
             </View>
+
+            {/* Footer */}
+            <View className="pb-6">
+              <Text className="text-center text-gray-500 text-sm">
+                Almost there! Just one more step
+              </Text>
+            </View>
           </View>
         </KeyboardAvoidingView>
       </SafeAreaView>
