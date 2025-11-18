@@ -1,5 +1,4 @@
-import exercise from "./exercise";
+import exercise from './exercise'
+import workout from './workout'
 
-export const schemaTypes = [
-    exercise
-]
+export const schemaTypes = [exercise, workout]
